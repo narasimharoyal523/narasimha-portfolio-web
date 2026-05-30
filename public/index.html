@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Narasimha Royal Portfolio</title>
+
+<link rel="stylesheet"
+href="static/style.css">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+
+<div class="spinner"></div>
+
+</div>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+
+NR Portfolio
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Hi, I'm
+
+<span class="highlight">
+
+K. Narasimha Royal
+
+</span>
+
+</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+
+Aspiring Python Developer,
+Web Developer,
+AI Enthusiast
+
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn">
+
+View Projects
+
+</a>
+
+<a href="static/resume.pdf"
+class="btn2">
+
+Download Resume
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" data-aos="fade-up">
+
+<h2>About Me</h2>
+
+<p>
+
+B.Tech CSE student passionate about
+Python, Flask, AI, Cybersecurity,
+and Full Stack Development.
+
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill">
+
+Python
+
+<div class="bar">
+
+<div class="progress python">
+
+90%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+Flask
+
+<div class="bar">
+
+<div class="progress flask">
+
+85%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+SQL
+
+<div class="bar">
+
+<div class="progress sql">
+
+80%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+JavaScript
+
+<div class="bar">
+
+<div class="progress js">
+
+75%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Stats -->
+
+<section class="stats">
+
+<div>
+
+<h1 class="counter" data-target="10">
+
+0
+
+</h1>
+
+<p>Projects</p>
+
+</div>
+
+<div>
+
+<h1 class="counter" data-target="5">
+
+0
+
+</h1>
+
+<p>Certificates</p>
+
+</div>
+
+<div>
+
+<h1 class="counter" data-target="2">
+
+0
+
+</h1>
+
+<p>Internships</p>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>Featured Projects</h2>
+
+<div class="project-filters">
+
+<button class="filter-btn active-filter"
+        data-filter="all">
+    All
+</button>
+
+<button class="filter-btn"
+        data-filter="python">
+    Python
+</button>
+
+<button class="filter-btn"
+        data-filter="web">
+    Web
+</button>
+
+<button class="filter-btn"
+        data-filter="iot">
+    IoT
+</button>
+
+<button class="filter-btn"
+        data-filter="ai">
+    AI
+</button>
+
+</div>
+
+<div class="project-grid">
+
+<div class="project-card python">
+
+<div class="project-content">
+
+<h3>Email Automation System</h3>
+
+<p>
+    Automated bulk email sending
+    using Python, SMTP and CSV.
+</p>
+
+<div class="tech-stack">
+
+    <span>Python</span>
+    <span>SMTP</span>
+    <span>CSV</span>
+
+</div>
+
+<div class="project-links">
+
+    <a href="#">
+        GitHub
+    </a>
+
+    <a href="#">
+        Demo
+    </a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-card web">
+
+<div class="project-content">
+
+<h3>Modern Portfolio Website</h3>
+
+<p>
+    Responsive portfolio built using
+    Flask, HTML, CSS and JavaScript.
+</p>
+
+<div class="tech-stack">
+
+    <span>Flask</span>
+    <span>CSS</span>
+    <span>JS</span>
+
+</div>
+
+<div class="project-links">
+
+    <a href="#">
+        GitHub
+    </a>
+
+    <a href="#">
+        Live
+    </a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-card iot">
+
+<div class="project-content">
+
+<h3>Smart Home Automation</h3>
+
+<p>
+    IoT-based smart home automation
+    using ESP32 and sensors.
+</p>
+
+<div class="tech-stack">
+
+    <span>ESP32</span>
+    <span>IoT</span>
+    <span>Sensors</span>
+
+</div>
+
+<div class="project-links">
+
+    <a href="#">
+        GitHub
+    </a>
+
+    <a href="#">
+        Demo
+    </a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-card ai">
+
+<div class="project-content">
+
+<h3>AI Resume Analyzer</h3>
+
+<p>
+    ATS scoring and resume analysis
+    using Python and NLP.
+</p>
+
+<div class="tech-stack">
+
+    <span>Python</span>
+    <span>NLP</span>
+    <span>AI</span>
+
+</div>
+
+<div class="project-links">
+
+    <a href="#">
+        GitHub
+    </a>
+
+    <a href="#">
+        Live
+    </a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact-details">
+<p><strong>Name:</strong> K. Narasimha Royal</p>
+<p><strong>Email:</strong> <a href="mailto:narasimharoyal523@gmail.com">narasimharoyal523@gmail.com</a></p>
+</div>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name">
+
+<input
+type="email"
+placeholder="Your Email">
+
+<textarea
+placeholder="Message">
+</textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<button id="topBtn">
+
+↑
+
+</button>
+
+<script src="static/script.js">
+</script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init();
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,843 @@
+/* =========================
+   GOOGLE FONTS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+
+    color:white;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+}
+
+/* =========================
+   LOADER
+========================= */
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#0f172a;
+    z-index:9999;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.spinner{
+    width:70px;
+    height:70px;
+
+    border:6px solid rgba(255,255,255,0.2);
+    border-top:6px solid #38bdf8;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+    position:fixed;
+
+    top:0;
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,0.05);
+
+    border-bottom:
+    1px solid rgba(255,255,255,0.1);
+
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+#themeBtn{
+    background:#38bdf8;
+    border:none;
+
+    padding:10px 15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+#themeBtn:hover{
+    transform:scale(1.1);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:#38bdf8;
+
+    filter:blur(180px);
+
+    opacity:0.25;
+
+    animation:float 8s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-50px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+.hero-content{
+    position:relative;
+    z-index:10;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.highlight{
+    color:#38bdf8;
+}
+
+.hero h2{
+    color:#94a3b8;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    max-width:650px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons{
+    margin-top:40px;
+}
+
+.btn,
+.btn2{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.4s;
+}
+
+.btn{
+    background:#38bdf8;
+    color:white;
+}
+
+.btn2{
+    border:2px solid #38bdf8;
+    color:white;
+    margin-left:15px;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 40px rgba(56,189,248,.4);
+}
+
+.btn2:hover{
+    background:#38bdf8;
+}
+
+/* =========================
+   SECTION STYLING
+========================= */
+
+section{
+    padding:120px 10%;
+}
+
+section h2{
+    text-align:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:50px;
+
+    color:#38bdf8;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+#about p{
+    text-align:center;
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:2;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skill{
+    margin-bottom:35px;
+}
+
+.bar{
+    width:100%;
+
+    background:rgba(255,255,255,0.1);
+
+    border-radius:30px;
+
+    overflow:hidden;
+}
+
+.progress{
+    padding:10px;
+
+    border-radius:30px;
+
+    text-align:right;
+
+    font-weight:600;
+}
+
+.python{
+    width:90%;
+    background:#38bdf8;
+}
+
+.flask{
+    width:85%;
+    background:#22c55e;
+}
+
+.sql{
+    width:80%;
+    background:#f59e0b;
+}
+
+.js{
+    width:75%;
+    background:#ef4444;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(200px,1fr));
+
+    gap:30px;
+
+    text-align:center;
+}
+
+.stats div{
+
+    padding:40px;
+
+    border-radius:20px;
+
+    backdrop-filter:blur(20px);
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.stats h1{
+    color:#38bdf8;
+    font-size:3rem;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+}
+
+.card{
+
+    background:
+    rgba(255,255,255,0.06);
+
+    border:1px solid
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(20px);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    transition:.4s;
+
+    cursor:pointer;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-15px)
+    scale(1.03);
+
+    box-shadow:
+    0 20px 40px
+    rgba(56,189,248,.25);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+input,
+textarea{
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:white;
+
+    outline:none;
+}
+
+textarea{
+    height:180px;
+}
+
+form button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#38bdf8;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+form button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 30px
+    rgba(56,189,248,.3);
+}
+
+/* =========================
+   TOP BUTTON
+========================= */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+    bottom:25px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#38bdf8;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:none;
+
+    z-index:1000;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode{
+
+    background:
+    linear-gradient(
+    135deg,
+    #000,
+    #111,
+    #222
+    );
+}
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:992px){
+
+    nav{
+        padding:15px 5%;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    section{
+        padding:100px 6%;
+    }
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .btn,
+    .btn2{
+        display:block;
+        margin:10px auto;
+    }
+
+    section h2{
+        font-size:2rem;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .logo{
+        font-size:1.3rem;
+    }
+
+    .stats h1{
+        font-size:2.2rem;
+    }
+
+    .card{
+        padding:20px;
+    }
+}
+/* Active Nav Link */
+
+.active{
+    color:#38bdf8 !important;
+}
+
+/* Reveal Animation */
+
+.card,
+.skill,
+.stats div{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Mouse Glow */
+
+.cursor-glow{
+    position:fixed;
+
+    width:250px;
+    height:250px;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(56,189,248,.15),
+        transparent 70%
+    );
+
+    pointer-events:none;
+
+    transform:
+    translate(-50%,-50%);
+
+    z-index:-1;
+}
+/* ==========================
+   PROJECT FILTERS
+========================== */
+
+.project-filters{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:50px;
+}
+
+.filter-btn{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:white;
+
+    transition:.4s;
+}
+
+.filter-btn:hover{
+
+    background:#38bdf8;
+}
+
+.active-filter{
+
+    background:#38bdf8;
+}
+
+/* ==========================
+   PROJECT GRID
+========================== */
+
+.project-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(350px,1fr));
+
+    gap:35px;
+}
+
+/* ==========================
+   PROJECT CARD
+========================== */
+
+.project-card{
+
+    background:
+    rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:.5s;
+
+    border:
+    1px solid rgba(255,255,255,.1);
+}
+
+.project-card:hover{
+
+    transform:
+    translateY(-15px);
+
+    box-shadow:
+    0 25px 50px
+    rgba(56,189,248,.25);
+}
+
+/* ==========================
+   IMAGE
+========================== */
+
+.project-card img{
+
+    width:100%;
+    height:220px;
+
+    object-fit:cover;
+
+    transition:.5s;
+}
+
+.project-card:hover img{
+
+    transform:scale(1.08);
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.project-content{
+
+    padding:25px;
+}
+
+.project-content h3{
+
+    color:#38bdf8;
+
+    margin-bottom:15px;
+}
+
+.project-content p{
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+}
+
+/* ==========================
+   TECH STACK
+========================== */
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+.tech-stack span{
+
+    background:
+    rgba(56,189,248,.15);
+
+    color:#38bdf8;
+
+    padding:8px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+}
+
+/* ==========================
+   PROJECT LINKS
+========================== */
+
+.project-links{
+
+    display:flex;
+    gap:15px;
+}
+
+.project-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#38bdf8;
+
+    padding:10px 20px;
+
+    border-radius:25px;
+
+    transition:.4s;
+}
+
+.project-links a:hover{
+
+    transform:translateY(-3px);
+}

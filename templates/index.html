@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Narasimha Royal Portfolio</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+
+<div class="spinner"></div>
+
+</div>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+
+NR Portfolio
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Hi, I'm
+
+<span class="highlight">
+
+K. Narasimha Royal
+
+</span>
+
+</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+
+Aspiring Python Developer,
+Web Developer,
+AI Enthusiast
+
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn">
+
+View Projects
+
+</a>
+
+<a href="/static/resume.pdf"
+class="btn2">
+
+Download Resume
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" data-aos="fade-up">
+
+<h2>About Me</h2>
+
+<p>
+
+B.Tech CSE student passionate about
+Python, Flask, AI, Cybersecurity,
+and Full Stack Development.
+
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill">
+
+Python
+
+<div class="bar">
+
+<div class="progress python">
+
+90%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+Flask
+
+<div class="bar">
+
+<div class="progress flask">
+
+85%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+SQL
+
+<div class="bar">
+
+<div class="progress sql">
+
+80%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+JavaScript
+
+<div class="bar">
+
+<div class="progress js">
+
+75%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Stats -->
+
+<section class="stats">
+
+<div>
+
+<h1 class="counter" data-target="10">
+
+0
+
+</h1>
+
+<p>Projects</p>
+
+</div>
+
+<div>
+
+<h1 class="counter" data-target="5">
+
+0
+
+</h1>
+
+<p>Certificates</p>
+
+</div>
+
+<div>
+
+<h1 class="counter" data-target="2">
+
+0
+
+</h1>
+
+<p>Internships</p>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="card">
+
+<h3>Smart Home Automation</h3>
+
+<p>
+
+ESP32-based smart home system
+with IoT controls.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Email Automation</h3>
+
+<p>
+
+Automated bulk email sending
+using Python.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Student Management</h3>
+
+<p>
+
+Flask + SQLite CRUD application.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>AI Resume Analyzer</h3>
+
+<p>
+
+Resume ATS analysis and scoring.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name">
+
+<input
+type="email"
+placeholder="Your Email">
+
+<textarea
+placeholder="Message">
+</textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<button id="topBtn">
+
+↑
+
+</button>
+
+<script src="{{ url_for('static',
+filename='script.js') }}">
+</script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init();
+</script>
+
+</body>
+
+</html>
